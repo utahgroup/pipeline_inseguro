@@ -1,0 +1,10 @@
+[INFO] Build iniciado
+
+[DEBUG] Conectando com banco
+user=admin
+password=Admin@123
+
+[DEBUG] Token JWT carregado:
+eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.fake.token
+
+[INFO] Deploy finalizado

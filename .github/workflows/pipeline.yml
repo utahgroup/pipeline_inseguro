@@ -1,0 +1,20 @@
+name: CI Pipeline
+
+on: [push]
+
+jobs:
+  build:
+    runs-on: ubuntu-latest
+
+    steps:
+      - name: Checkout
+        uses: actions/checkout@v3
+
+      - name: Build
+        run: |
+          echo "Building application..."
+
+      - name: Deploy
+        run: |
+          echo "Deploy iniciado"
+          echo "Senha: Prod@123"   
